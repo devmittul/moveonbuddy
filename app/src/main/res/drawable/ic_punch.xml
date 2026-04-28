@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Fist -->
+    <path
+        android:fillColor="#FFA07A"
+        android:pathData="M344,208c0,8.84 -7.16,16 -16,16h-80c-8.84,0 -16,-7.16 -16,-16v-48c0,-8.84 7.16,-16 16,-16h80c8.84,0 16,7.16 16,16V208z" />
+    <path
+        android:fillColor="#E27B58"
+        android:pathData="M344,160c0,-8.84 -7.16,-16 -16,-16h-80c-8.84,0 -16,7.16 -16,16v48c0,8.84 7.16,16 16,16h80c8.84,0 16,-7.16 16,-16" />
+    <path
+        android:fillColor="#FFB6A4"
+        android:pathData="M324,212c-1.5,1.5 -3.76,2 -6,2h-40c-8.84,0 -16,-7.16 -16,-16v-24c0,-8.84 7.16,-16 16,-16h40c2.24,0 4.5,0.5 6,2" />
+    <path
+        android:fillColor="#D35933"
+        android:pathData="M304,224h-40c-13.25,0 -24,-10.75 -24,-24v-48c0,-13.25 10.75,-24 24,-24h40c13.25,0 24,10.75 24,24v48C328,213.25 317.25,224 304,224z" />
+    <path
+        android:fillColor="#B44224"
+        android:pathData="M328,176v24c0,13.25 -10.75,24 -24,24h-40c-13.25,0 -24,-10.75 -24,-24v-24H328z" />
+
+    <!-- Shockwave Lines -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M280,120 L300,100" />
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M330,150 L360,140" />
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M270,240 L290,260" />
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M330,230 L360,240" />
+</vector> 

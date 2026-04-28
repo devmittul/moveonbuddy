@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_height">120dp</dimen>
+    <dimen name="card_margin">16dp</dimen>
+    <dimen name="quick_sos_margin">24dp</dimen>
+</resources> 

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Impact Circle -->
+    <path
+        android:fillColor="#80FF0000"
+        android:pathData="M100,100 m-60,0 a60,60 0,1 1,120 0 a60,60 0,1 1,-120 0"/>
+    
+    <!-- Impact Stars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,100 L50,90 L60,80 L70,90 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M140,100 L150,90 L140,80 L130,90 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,60 L90,50 L80,60 L90,70 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,140 L90,150 L80,140 L90,130 Z"/>
+    
+    <!-- Impact Lines -->
+    <path
+        android:strokeColor="#FFEB3B"
+        android:strokeWidth="4"
+        android:pathData="M30,100 L170,100"/>
+    
+    <path
+        android:strokeColor="#FFEB3B"
+        android:strokeWidth="4"
+        android:pathData="M100,30 L100,170"/>
+    
+    <path
+        android:strokeColor="#FFEB3B"
+        android:strokeWidth="4"
+        android:pathData="M50,50 L150,150"/>
+    
+    <path
+        android:strokeColor="#FFEB3B"
+        android:strokeWidth="4"
+        android:pathData="M50,150 L150,50"/>
+    
+    <!-- Diagonal Impact Lines -->
+    <path
+        android:strokeColor="#FFFF00"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M60,60 L80,80"/>
+    
+    <path
+        android:strokeColor="#FFFF00"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M120,120 L140,140"/>
+    
+    <path
+        android:strokeColor="#FFFF00"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M60,140 L80,120"/>
+    
+    <path
+        android:strokeColor="#FFFF00"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M120,80 L140,60"/>
+</vector> 

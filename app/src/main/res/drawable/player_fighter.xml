@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="300dp"
+    android:viewportWidth="200"
+    android:viewportHeight="300">
+
+    <!-- Body silhouette - blue tint -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M100,80 C110,80 120,85 125,95 L130,110 C135,120 140,125 145,130 L150,140 C155,150 155,160 150,170 L145,180 C140,190 130,195 120,195 L110,195 C100,195 90,190 85,180 L80,170 C75,160 75,150 80,140 L85,130 C90,120 95,115 100,110 L95,95 C90,85 95,80 100,80 Z" />
+
+    <!-- Head -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M100,50 C110,50 120,60 120,70 L120,80 C120,90 110,100 100,100 C90,100 80,90 80,80 L80,70 C80,60 90,50 100,50 Z" />
+
+    <!-- Headband -->
+    <path
+        android:fillColor="#FF5252"
+        android:pathData="M80,70 L120,70 L118,65 L82,65 Z" />
+
+    <!-- Eyes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M90,75 C92,75 94,77 94,79 C94,81 92,83 90,83 C88,83 86,81 86,79 C86,77 88,75 90,75 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M110,75 C112,75 114,77 114,79 C114,81 112,83 110,83 C108,83 106,81 106,79 C106,77 108,75 110,75 Z" />
+
+    <!-- Left arm - attacking position -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M85,130 C80,130 70,135 60,145 L50,155 C45,160 40,165 35,170 C30,175 25,180 20,185 L15,190 C15,190 14,191 14,192 C14,193 15,194 16,194 L25,194 C27,194 29,193 30,192 L40,182 C45,177 50,172 55,167 C60,162 65,157 70,152 L80,142 C85,137 87,135 90,140 L85,130 Z" />
+
+    <!-- Right arm - guard position -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M150,140 C155,140 160,145 165,150 L170,155 C175,160 180,165 185,170 L170,170 C165,170 160,165 155,160 L150,155 C145,150 140,145 135,140 L150,140 Z" />
+
+    <!-- Left leg -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M85,180 C80,185 75,190 70,195 L65,200 C60,205 55,210 50,215 L45,220 C40,225 35,230 30,235 L25,240 C25,240 25,241 25,242 C25,243 26,244 27,244 L40,244 C42,244 44,243 45,242 L55,232 C60,227 65,222 70,217 C75,212 80,207 85,202 L90,197 C95,192 100,187 105,182 L85,180 Z" />
+
+    <!-- Right leg -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M120,195 C125,200 130,205 135,210 L140,215 C145,220 150,225 155,230 L160,235 C165,240 170,245 175,250 L180,255 C180,255 181,256 181,257 C181,258 180,259 179,259 L165,259 C163,259 161,258 160,257 L150,247 C145,242 140,237 135,232 C130,227 125,222 120,217 L115,212 C110,207 105,202 100,197 L120,195 Z" />
+
+    <!-- Fighting aura -->
+    <path
+        android:fillColor="#82B1FF"
+        android:fillAlpha="0.3"
+        android:pathData="M100,30 C120,30 140,40 150,60 L160,80 C170,100 170,120 160,140 L150,160 C140,180 120,190 100,190 C80,190 60,180 50,160 L40,140 C30,120 30,100 40,80 L50,60 C60,40 80,30 100,30 Z" />
+</vector> 

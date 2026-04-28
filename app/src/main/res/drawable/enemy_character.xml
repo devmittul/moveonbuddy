@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="200dp"
+    android:viewportWidth="120"
+    android:viewportHeight="200">
+
+    <!-- Body -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M55,65 C50,70 45,90 45,105 L45,160 C45,170 50,180 55,185 L65,185 C70,180 75,170 75,160 L75,105 C75,90 70,70 65,65 Z" />
+
+    <!-- Head -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M60,40 m-20,0 a20,20 0,1 1,40 0 a20,20 0,1 1,-40 0" />
+
+    <!-- Left Arm -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M45,75 C40,80 30,85 25,95 C20,105 20,115 25,120 C30,125 35,120 40,115 C45,110 45,105 45,100 Z" />
+
+    <!-- Right Arm -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M75,75 C80,80 90,85 95,95 C100,105 100,115 95,120 C90,125 85,120 80,115 C75,110 75,105 75,100 Z" />
+
+    <!-- Left Leg -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M55,185 C50,185 45,190 45,195 C45,200 50,200 55,200 C55,200 55,190 55,185 Z" />
+
+    <!-- Right Leg -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M65,185 C70,185 75,190 75,195 C75,200 70,200 65,200 C65,200 65,190 65,185 Z" />
+
+    <!-- Face Details - Eyes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,35 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,35 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0" />
+
+    <!-- Angry Eyebrows -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M52,30 L58,27" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M62,27 L68,30" />
+
+    <!-- Evil Grin -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M50,45 C55,50 65,50 70,45" />
+
+    <!-- Guard/Fighting Stance Highlight -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M40,105 C35,110 30,115 35,120 M80,105 C85,110 90,115 85,120" />
+</vector> 

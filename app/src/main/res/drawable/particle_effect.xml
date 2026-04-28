@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Small particles (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M90,90 m-5,0 a5,5 0,1 1,10 0 a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M110,85 m-4,0 a4,4 0,1 1,8 0 a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,110 m-6,0 a6,6 0,1 1,12 0 a6,6 0,1 1,-12 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M115,110 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0" />
+    
+    <!-- Medium particles (orange) -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M70,100 m-8,0 a8,8 0,1 1,16 0 a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M130,100 m-7,0 a7,7 0,1 1,14 0 a7,7 0,1 1,-14 0" />
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M100,70 m-6,0 a6,6 0,1 1,12 0 a6,6 0,1 1,-12 0" />
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M100,130 m-9,0 a9,9 0,1 1,18 0 a9,9 0,1 1,-18 0" />
+    
+    <!-- Flying particles (red) -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M60,60 L50,50 L60,40 L70,50 Z" />
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M140,60 L150,50 L140,40 L130,50 Z" />
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M60,140 L50,150 L60,160 L70,150 Z" />
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M140,140 L150,150 L140,160 L130,150 Z" />
+</vector> 

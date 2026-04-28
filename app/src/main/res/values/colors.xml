@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Main theme colors -->
+    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorPrimaryDark">#388E3C</color>
+    <color name="colorAccent">#03A9F4</color>
+    
+    <!-- Background colors -->
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorSurface">#262A33</color>
+    
+    <!-- Text colors -->
+    <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#B3FFFFFF</color>
+    
+    <!-- Card colors with blue gradient tones -->
+    <color name="colorCardAskMe">#3F51B5</color>
+    <color name="colorCardLetsFight">#1E88E5</color>
+    <color name="colorCardSOS">#E53935</color>
+    <color name="colorCardTasks">#00897B</color>
+    
+    <!-- Additional colors -->
+    <color name="colorSuccess">#4CAF50</color>
+    <color name="colorError">#F44336</color>
+    <color name="colorWarning">#FFC107</color>
+    
+    <!-- SOS button color -->
+    <color name="quick_sos_color">#80FF5252</color>
+    
+    <!-- New colors for PIN screen -->
+    <color name="background_dark">#121212</color>
+    <color name="text_secondary">#BBBBBB</color>
+    <color name="button_background">#1E1E1E</color>
+    
+    <!-- New colors for period, fertile, ovulation and regular days -->
+    <color name="colorPeriod">#E91E63</color>
+    <color name="colorFertile">#2196F3</color>
+    <color name="colorOvulation">#9C27B0</color>
+    <color name="colorRegular">#757575</color>
+</resources>

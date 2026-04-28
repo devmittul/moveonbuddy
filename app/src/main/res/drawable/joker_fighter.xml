@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="300dp"
+    android:viewportWidth="200"
+    android:viewportHeight="300">
+
+    <!-- Body silhouette - purple tint -->
+    <path
+        android:fillColor="#6A1B9A"
+        android:pathData="M100,80 C90,80 80,85 75,95 L70,110 C65,120 60,125 55,130 L50,140 C45,150 45,160 50,170 L55,180 C60,190 70,195 80,195 L90,195 C100,195 110,190 115,180 L120,170 C125,160 125,150 120,140 L115,130 C110,120 105,115 100,110 L105,95 C110,85 105,80 100,80 Z" />
+
+    <!-- Head -->
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M100,50 C90,50 80,60 80,70 L80,80 C80,90 90,100 100,100 C110,100 120,90 120,80 L120,70 C120,60 110,50 100,50 Z" />
+
+    <!-- Hair -->
+    <path
+        android:fillColor="#4A148C"
+        android:pathData="M80,70 C80,65 75,60 70,60 L65,60 C60,60 55,65 55,70 L60,75 C65,80 70,75 75,70 L80,70 Z" />
+    <path
+        android:fillColor="#4A148C"
+        android:pathData="M120,70 C120,65 125,60 130,60 L135,60 C140,60 145,65 145,70 L140,75 C135,80 130,75 125,70 L120,70 Z" />
+
+    <!-- Face paint -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,60 L95,60 L95,65 L100,70 L105,65 L105,60 L115,60 L115,75 L105,80 L95,80 L85,75 Z" />
+
+    <!-- Evil smile -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M85,85 L115,85 C115,85 115,90 110,92 L90,92 C85,90 85,85 85,85 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M90,92 L110,92 C110,92 115,93 115,95 C115,97 110,98 105,98 L95,98 C90,98 85,97 85,95 C85,93 90,92 90,92 Z" />
+
+    <!-- Left arm -->
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M55,130 C50,130 45,135 40,140 L35,145 C30,150 25,155 20,160 L15,165 C10,170 5,175 0,180 L10,185 C15,185 20,180 25,175 L30,170 C35,165 40,160 45,155 L50,150 C55,145 60,140 65,135 L55,130 Z" />
+
+    <!-- Right arm - attacking position -->
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M115,130 C120,130 130,135 140,145 L150,155 C155,160 160,165 165,170 C170,175 175,180 180,185 L185,190 C185,190 186,191 186,192 C186,193 185,194 184,194 L175,194 C173,194 171,193 170,192 L160,182 C155,177 150,172 145,167 C140,162 135,157 130,152 L120,142 C115,137 113,135 110,140 L115,130 Z" />
+
+    <!-- Left leg - wide stance -->
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M80,195 C75,200 70,205 65,210 L60,215 C55,220 50,225 45,230 L40,235 C35,240 30,245 25,250 L20,255 C20,255 19,256 19,257 C19,258 20,259 21,259 L35,259 C37,259 39,258 40,257 L50,247 C55,242 60,237 65,232 C70,227 75,222 80,217 L85,212 C90,207 95,202 100,197 L80,195 Z" />
+
+    <!-- Right leg - wide stance -->
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M115,195 C120,200 125,205 130,210 L135,215 C140,220 145,225 150,230 L155,235 C160,240 165,245 170,250 L175,255 C175,255 176,256 176,257 C176,258 175,259 174,259 L160,259 C158,259 156,258 155,257 L145,247 C140,242 135,237 130,232 C125,227 120,222 115,217 L110,212 C105,207 100,202 95,197 L115,195 Z" />
+
+    <!-- Evil aura -->
+    <path
+        android:fillColor="#CE93D8"
+        android:fillAlpha="0.3"
+        android:pathData="M100,30 C80,30 60,40 50,60 L40,80 C30,100 30,120 40,140 L50,160 C60,180 80,190 100,190 C120,190 140,180 150,160 L160,140 C170,120 170,100 160,80 L150,60 C140,40 120,30 100,30 Z" />
+</vector> 
